@@ -2,6 +2,8 @@ Welcome to the fifth-monitor wiki!
 
 Patterns we've discovered so far:
 
+- check back soon!
+
 Patterns/info we're hoping to discover/actively looking for
 
 - determine the unique number of "hex decoded" node names
